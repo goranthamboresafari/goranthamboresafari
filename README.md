@@ -1,16 +1,14 @@
-## Hi there 👋
+# Go Ranthambore Safari
 
-<!--
-**goranthamboresafari/goranthamboresafari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Private Ranthambore safari booking assistance in Sawai Madhopur, Rajasthan. We help guests plan Gypsy and Canter safaris in the morning and evening, with zones subject to availability. This is not an official government website.
 
-Here are some ideas to get you started:
+## Safari rates (per Indian guest)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Gypsy:** ₹2,200 per Indian guest
+- **Canter:** ₹1,800 per Indian guest
+
+## Contact
+
+- **Phone / WhatsApp:** +91 91160 70145
+- **Hours:** 6 AM–10 PM
+- **Website:** [goranthamboresafari.in](https://www.goranthamboresafari.in/)
