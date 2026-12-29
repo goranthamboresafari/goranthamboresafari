@@ -4,7 +4,7 @@ Private Ranthambore safari booking assistance in Sawai Madhopur, Rajasthan. We h
 
 ## Safari rates (per Indian guest)
 
-- **Gypsy:** ₹2,200 per Indian guest
+- **Gypsy:** ₹2,300 per Indian guest
 - **Canter:** ₹1,800 per Indian guest
 
 ## Contact
